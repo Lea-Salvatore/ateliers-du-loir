@@ -19,17 +19,16 @@ Mon rôle : comprendre l'existant, réorganiser le réseau, le sécuriser, puis 
 
 ## Le réseau cible
 
-```mermaid
+%%{init: {'theme': 'neutral'}}%%
 flowchart TD
-    NET([Internet]) --- FW[FW01 - pare-feu pfSense]
-    VPN([VPN des commerciaux]) --- FW
-    FW ---|lien trunk| SW[Switch - Open vSwitch]
-    SW --- V10[VLAN 10 - Administration]
-    SW --- V20[VLAN 20 - Serveurs]
-    SW --- V30[VLAN 30 - Bureaux et artistes 3D]
-    SW --- V40[VLAN 40 - Ferme de rendu]
-    SW --- V50[VLAN 50 - Sauvegardes]
-```
+    NET([Internet]) --- FW[FW01<br/>pfSense]
+    VPN([VPN commerciaux<br/>10.41.99.0/24]) --- FW
+    FW ---|trunk| SW[Switch]
+    SW --- V10[Admin<br/>VLAN 10<br/>10.41.10.0/24]
+    SW --- V20[Serveurs<br/>VLAN 20<br/>10.41.20.0/24]
+    SW --- V30[Bureaux et artistes<br/>VLAN 30<br/>10.41.30.0/24]
+    SW --- V40[Ferme de rendu<br/>VLAN 40<br/>10.41.40.0/24]
+    SW --- V50[Sauvegardes<br/>VLAN 50<br/>10.41.50.0/24]
 
 Le réseau est séparé en cinq zones. Par défaut, le pare-feu bloque tout : seuls les échanges utiles et justifiés sont autorisés.
 
