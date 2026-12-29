@@ -19,6 +19,7 @@ Mon rôle : comprendre l'existant, réorganiser le réseau, le sécuriser, puis 
 
 ## Le réseau cible
 
+```mermaid
 %%{init: {'theme': 'neutral'}}%%
 flowchart TD
     NET([Internet]) --- FW[FW01<br/>pfSense]
@@ -29,7 +30,7 @@ flowchart TD
     SW --- V30[Bureaux et artistes<br/>VLAN 30<br/>10.41.30.0/24]
     SW --- V40[Ferme de rendu<br/>VLAN 40<br/>10.41.40.0/24]
     SW --- V50[Sauvegardes<br/>VLAN 50<br/>10.41.50.0/24]
-
+```
 Le réseau est séparé en cinq zones. Par défaut, le pare-feu bloque tout : seuls les échanges utiles et justifiés sont autorisés.
 
 La ferme de rendu regroupe les machines qui calculent les images finales. Elle n'a pas accès à Internet, pour éviter qu'un modèle ne soit volé ou que ses machines ne soient détournées.
