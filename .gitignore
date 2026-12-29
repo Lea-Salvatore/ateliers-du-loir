@@ -1,0 +1,19 @@
+# Secrets et clés
+.env
+*.key
+*.pem
+wg*.conf
+
+# Exports de configuration pfSense (ils contiennent des secrets)
+config-*.xml
+
+# Captures réseau
+*.pcap
+*.pcapng
+
+# Images et disques de machines virtuelles
+*.iso
+*.ova
+*.img
+*.qcow2
+*.vmdk
