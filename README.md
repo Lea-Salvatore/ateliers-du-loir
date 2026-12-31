@@ -31,7 +31,7 @@ Chaque chapitre associe une partie technique et un livrable de gouvernance.
 
 | Chapitre | Technique | Gouvernance | État |
 | --- | --- | --- | --- |
-| 1. État des lieux | Réseau de départ, inventaire | Inventaire des actifs [X] | terminé |
+| | 1. État des lieux | Réseau de départ, inventaire | Inventaire des actifs | ✅ Terminé |
 | 2. Segmentation | VLAN, règles pfSense, VPN | Matrice des flux justifiée | À faire |
 | 3. Identités | Active Directory, groupes, GPO | Procédure d'arrivée et de départ | À faire |
 | 4. Supervision | Wazuh, Sysmon, journaux | Procédure de gestion d'incident | À faire |
