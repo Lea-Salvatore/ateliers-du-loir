@@ -1,6 +1,4 @@
-# Chapitre 1 : état des lieux
 
-**État : en cours**
 # Chapitre 1 : état des lieux
 
 **État : en cours**
