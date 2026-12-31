@@ -37,5 +37,5 @@ Marc peut joindre directement le serveur de fichiers, la ferme de rendu et le se
 
 Le réseau de départ est complet. Il reste à :
 
-- [ ] Compléter l'[inventaire des actifs](../gouvernance/01-inventaire-des-actifs.md)
+- [x] Compléter l'[inventaire des actifs](../gouvernance/01-inventaire-des-actifs.md)
 - [ ] Séparer le réseau en zones, au chapitre 2
