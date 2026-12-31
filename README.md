@@ -54,3 +54,11 @@ Chaque chapitre associe une partie technique et un livrable de gouvernance.
 ## Outils prévus
 
 GNS3, pfSense, Open vSwitch, WireGuard, Active Directory, Wazuh.
+
+## À propos de ce projet
+
+Je débute dans la cybersécurité et c'est mon premier projet de ce type.
+
+J'ai utilisé Claude, un assistant IA, notamment pour construire le scénario de l'entreprise et définir ses besoins. Il m'a aussi guidée dans l'utilisation de Git et GitHub, que je découvrais.
+
+Ce projet m'a déjà beaucoup appris sur ces outils : créer un dépôt, enregistrer mes modifications, corriger mes erreurs et documenter mon travail étape par étape.
